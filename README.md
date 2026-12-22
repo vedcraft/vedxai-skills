@@ -65,7 +65,7 @@ Ask your assistant: "List my drafts", or "What is my usage this month?".
 
 ## Skills
 
-automations, brand, compliance, connectors, content-creation, documents, images, insights, jobs, library, post-management.
+automations, brand, brand-scorecard, compliance, connectors, content-creation, documents, images, insights, jobs, library, post-management.
 
 ## Safety
 
